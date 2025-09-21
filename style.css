@@ -1,0 +1,141 @@
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background: hsl(211, 68%, 94%);
+}
+.container{
+    border: none;
+    border-radius:12px ;
+    background: white;
+    width: 40%;
+    padding: 2%;
+    box-shadow:  2px 3px 10px  hsl(219, 14%, 63%);
+}
+.part1{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.notify{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+.notify h1{
+    font-weight: bolder;
+    font-size: 32px;
+    color: hsl(224, 21%, 14%);
+}
+#selected{
+    color: white;
+    background: hsl(219, 85%, 26%);
+    width: 25px;
+    height: 20px;
+    border: none;
+    border-radius: 12px;
+    padding: 10px;
+    font-size: 24px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+.comments{
+    margin: 10px 0px;
+    width: 91%;
+    height: 52px;
+    padding: 20px 30px;
+    border: none;
+    border-radius: 8px;
+    display: flex;
+    align-items:center;
+    justify-content: start;
+    gap: 30px;
+    border: none;
+}
+.comments img{
+    width: 60px;
+    height: 60px;
+}
+.comments:hover,.priv-sms:hover{
+    cursor: pointer;
+    background:  hsl(205, 33%, 90%);
+}
+.comments .name{
+    font-weight: bolder;
+    text-transform: capitalize;
+}
+.comments .name:hover,.comments .post:hover,.part1 p:hover {
+    color: hsl(219, 83%, 42%);
+    cursor: pointer;
+}
+.comments .post{
+    color: rgba(0, 0, 0, 0.527);
+    font-weight: bolder;
+}
+.comments #time{
+    margin-top: -10px;
+    color: rgba(95, 95, 95, 0.603);
+}
+.comments .chess{
+    color:  hsl(219, 85%, 26%);
+    font-weight: 800;
+}
+.priv{
+    height: 64px;
+    justify-content: start;
+}
+.priv-sms{
+    padding: 5px 10px;
+    border: 1px solid hsl(205, 33%, 90%);
+    border-radius: 6px;
+}
+.smith{
+    margin-top: 90px;
+}
+.smithpic{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.comment-text .seen{
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    border: none;
+    background:hsl(1, 90%, 64%);
+    display: flex;
+    /* display: none; */
+}
+.comment-text .p1{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+@media(max-width:375px){
+    html{
+        font-size: 80%;
+    }
+    .container{
+        width: 100%;
+         padding: 1%;
+    }
+    .comments{
+        gap: 20px;
+        width: 80%;
+    }
+    .smith{
+        margin-top: 50%;
+    }
+    .comment-text .p1{
+        gap: 1px;
+    }
+    .comments img{
+    width: 40px;
+    height: 40px;
+    }
+}
